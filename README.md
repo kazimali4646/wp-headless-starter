@@ -49,7 +49,7 @@ export async function POST(req: Request) {
 ## Requirements
 
 - Requires: WordPress 6.2+, PHP 8.0+
-- Tested up to: WordPress 6.5
+- Tested up to: WordPress 6.6
 
 ## License
 

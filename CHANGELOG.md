@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 - 2024-10-07
+
+- Add Next.js App Router example to README
+
 ## 1.0.1 - 2024-08-20
 
 - Tested with WordPress 6.6

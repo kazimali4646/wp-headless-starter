@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 - 2025-05-17
+
+- Tested with WordPress 6.8
+
 ## 1.1.0 - 2025-05-09
 
 - Allow wp-config constants to override settings

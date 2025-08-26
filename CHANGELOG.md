@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.2 - 2025-08-26
+
+- Add wphs_rewrite_permalinks filter
+
 ## 1.1.1 - 2025-05-17
 
 - Tested with WordPress 6.8

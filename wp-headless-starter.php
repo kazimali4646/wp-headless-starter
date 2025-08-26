@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       WP Headless Starter
  * Description:       Helpers for using WordPress as a headless CMS: extra REST endpoints, CORS, front-end previews and on-demand revalidation.
- * Version:           1.1.1
+ * Version:           1.1.2
  * Requires at least: 6.2
  * Requires PHP:      8.0
  * Author:            Kazim Ali
@@ -12,7 +12,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WPHS_VERSION', '1.1.1' );
+define( 'WPHS_VERSION', '1.1.2' );
 define( 'WPHS_NS', 'headless/v1' );
 
 /**

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.3 - 2025-09-11
+
+- Revalidate the posts page when a post changes
+
 ## 1.1.2 - 2025-08-26
 
 - Add wphs_rewrite_permalinks filter

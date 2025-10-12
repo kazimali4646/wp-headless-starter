@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.4 - 2025-10-12
+
+- Return relative paths for internal menu links
+
 ## 1.1.3 - 2025-09-11
 
 - Revalidate the posts page when a post changes

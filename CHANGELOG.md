@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.5 - 2025-10-30
+
+- Allow localhost origins on local and development environments
+
 ## 1.1.4 - 2025-10-12
 
 - Return relative paths for internal menu links

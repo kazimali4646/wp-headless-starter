@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.6 - 2025-12-18
+
+- Tested with WordPress 6.9
+
 ## 1.1.5 - 2025-10-30
 
 - Allow localhost origins on local and development environments

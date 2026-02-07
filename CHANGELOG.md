@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.7 - 2026-02-07
+
+- Return 404 for password protected content in node endpoint
+
 ## 1.1.6 - 2025-12-18
 
 - Tested with WordPress 6.9

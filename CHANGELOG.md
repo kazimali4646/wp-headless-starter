@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.8 - 2026-02-17
+
+- Skip revisions and autosaves when revalidating
+
 ## 1.1.7 - 2026-02-07
 
 - Return 404 for password protected content in node endpoint
